@@ -1,0 +1,41 @@
+{
+  "_": "v1.11 production calibration shape — coefficients reflect the state captured 2026-04-29. Real calibration ships via the HF Dataset (https://huggingface.co/datasets/Humanswith-ai/contentos-preprint).",
+  "source": "ml_calibrate_one merge",
+  "last_updated": "2026-04-27T09:35:23Z",
+  "detectors": {
+    "ai_detect": {
+      "en": {
+        "A": -106.17,
+        "B": 22.26,
+        "n": 800,
+        "n_positive": 400,
+        "inverted": false,
+        "auroc_raw": 0.977,
+        "auroc_cal": 0.977,
+        "best_f1_threshold_cal": 0.43
+      },
+      "ru": {
+        "A": -37.85,
+        "B": 7.21,
+        "n": 800,
+        "n_positive": 400,
+        "inverted": false,
+        "auroc_raw": 0.723,
+        "auroc_cal": 0.723,
+        "best_f1_threshold_cal": 0.355
+      }
+    },
+    "desklib": {
+      "en": {
+        "A": -22.49,
+        "B": 21.86,
+        "n": 800,
+        "n_positive": 400,
+        "inverted": false,
+        "auroc_raw": 0.913,
+        "auroc_cal": 0.913,
+        "best_f1_threshold_cal": 0.65
+      }
+    }
+  }
+}
