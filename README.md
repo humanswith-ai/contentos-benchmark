@@ -3,11 +3,17 @@
 A reproducible bilingual (English + Russian) AI-text-detection ensemble
 with adversarial robustness evaluation.
 
-> Headline numbers (v1.0.2, 2026-04-29):
+> Headline numbers (unchanged in v1.1.0, baseline from v1.0.2 2026-04-29):
 > - **EN OOD AUROC: 0.864** (176-sample expanded smoke battery)
 > - **RU OOD AUROC: 0.846**
 > - **EN Adversarial AUROC: 0.998** on 300-sample paraphrase-paired set
 > - **p50 latency: 1.2 s** on 8-core CPU, no GPU
+
+> v1.1 (2026-05-01) adds: 17-fixture regression corpus (was 6),
+> Yandex Дзен engine profile (6 engines now), per-engine A/B
+> discrimination harness, KG-lite L0.5 factcheck shortcut, 50-claim
+> factcheck golden set, calibration v2.0 corpus harvest scripts,
+> brief-quality drift detector. Full notes in [CHANGELOG.md](CHANGELOG.md).
 
 ## What this is
 
