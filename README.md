@@ -24,6 +24,7 @@ Open-source benchmark + reproduction code for the ContentOS preprint:
 - **Calibration corpus + JSON + figures:** [HF Dataset](https://huggingface.co/datasets/Humanswith-ai/contentos-preprint)
 - **This repo:** evaluation scripts, regression test suite, atomic-swap
   deploy templates, methodology notes
+- **Production API:** the ensemble runs inside [ContentOS](https://contentos.hwai-ops.xyz). Full HTTP API surface (70 endpoints incl. `/analyze/ai-detect-ensemble`, `/factcheck`, `/aeo-score`) documented in [`humanswith-ai/contentos-api-docs`](https://github.com/humanswith-ai/contentos-api-docs) (private, HWAI team).
 
 ## Why this matters
 
